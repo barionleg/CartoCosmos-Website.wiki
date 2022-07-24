@@ -20,3 +20,6 @@ https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4
 
 
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/wmts/index.html
+
+https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/test/mocha.html
+
