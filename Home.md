@@ -6,3 +6,7 @@ https://barionleg.github.io/CartoCosmos-Website/website/index.html
 
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/local-projections/europe/index_austria.html
 
+https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/local-projections/nz/index_wellington.html
+
+
+
