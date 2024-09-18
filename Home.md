@@ -49,4 +49,11 @@ find maps:
 
 ![image](https://github.com/user-attachments/assets/e27d0074-7174-4d9c-a661-fd2f40a78fe1)
 
+https://astrogeology-usgs.hub.arcgis.com/pages/interactive-maps-ganymede
+
+![image](https://github.com/user-attachments/assets/3279086c-19da-4961-b3f2-e4493addb337)
+
+https://astrogeology-usgs.hub.arcgis.com/pages/interactive-maps-venus
+
+![image](https://github.com/user-attachments/assets/51e424c0-2b02-4d97-b2ab-8fe5938d72f8)
 
