@@ -2,9 +2,19 @@ Welcome to the CartoCosmos-Website wiki!
 
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/image-overlay/index.html
 
+![image](https://github.com/user-attachments/assets/cdb4696c-5305-44e6-b3e6-5c2e317f2aff)
+
+![image](https://github.com/user-attachments/assets/dc4174cc-00a0-4175-84c8-65b914ed1561)
+
+
 https://barionleg.github.io/CartoCosmos-Website/website/index.html
 
+![image](https://github.com/user-attachments/assets/ac973bdf-6a62-41f0-b9af-16f6d7173951)
+
+
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/local-projections/europe/index_austria.html
+
+nz opening long time
 
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/local-projections/nz/index_wellington.html
 
@@ -22,4 +32,10 @@ https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/examples/wmts/index.html
 
 https://barionleg.github.io/CartoCosmos-Website/new-website/public/leaflet/proj4Leaflet/test/mocha.html
+
+https://barionleg.github.io/CartoCosmos-Website/website/project-details.html
+
+![image](https://github.com/user-attachments/assets/bc292161-c417-44df-9319-7cb0d50cfb2e)
+
+![image](https://github.com/user-attachments/assets/45a16346-1c83-467a-ac69-4949b70cbde1)
 
